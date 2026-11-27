@@ -9,6 +9,8 @@ import '../styles/globals.css';
 import PlatformOverview from '../features/landing/components/PlatformOverview';
 import CoreCapabilities from '../features/landing/components/CoreCapabilities';
 import HotelInventoryIntelligence from '../features/landing/components/HotelInventoryIntelligence';
+import SightseeingIntelligence from
+  "../features/landing/components/SightseeingIntelligence";
 
 type Theme = 'light' | 'dark';
 
@@ -168,6 +170,7 @@ export default function App() {
           <PlatformOverview></PlatformOverview>
           <CoreCapabilities />
           <HotelInventoryIntelligence />
+          <SightseeingIntelligence />
           <footer className="page-footer"><span>© 2026 Copia AI</span><span>Trusted intelligence for travel inventory</span></footer>
         </div>
       </main>
