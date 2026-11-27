@@ -3627,3 +3627,271 @@ h1 { margin: 30px 0 18px; max-width: 690px; color: var(--text); font-size: clamp
     padding: 17px;
   }
 }
+
+/* =========================================
+   SECTION 9 — RESOURCES
+========================================= */
+
+.resources-section {
+  position: relative;
+  padding: 125px 12px 75px;
+}
+
+/* Section heading */
+
+.resources-heading {
+  margin-bottom: 42px;
+}
+
+.resources-heading-content {
+  display: grid;
+  grid-template-columns: 1.15fr .85fr;
+  align-items: end;
+  gap: 45px;
+  margin-top: 24px;
+}
+
+.resources-heading-content h2 {
+  margin: 0;
+  color: var(--text);
+  font-size: clamp(34px, 3.2vw, 46px);
+  line-height: 1.16;
+  font-weight: 800;
+  letter-spacing: -1.8px;
+}
+
+.resources-heading-content h2 span {
+  color: var(--soft-muted);
+}
+
+.resources-heading-content > p {
+  max-width: 470px;
+  margin: 0 0 5px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+/* Resource grid */
+
+.resources-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+/* Resource card */
+
+.resource-card {
+  min-width: 0;
+  min-height: 310px;
+  display: flex;
+  flex-direction: column;
+  padding: 25px;
+  border-radius: 25px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  transition:
+    transform .25s ease,
+    box-shadow .25s ease;
+}
+
+.resource-card:hover {
+  transform: translateY(-6px);
+}
+
+/* Card header */
+
+.resource-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.resource-icon {
+  width: 49px;
+  height: 49px;
+  display: grid;
+  place-items: center;
+  border-radius: 16px;
+  border: 1px solid var(--line);
+  background: var(--surface-strong);
+  color: var(--muted);
+  box-shadow: var(--shadow-small);
+}
+
+.resource-number {
+  color: var(--soft-muted);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+/* Card content */
+
+.resource-card-content {
+  margin-top: 27px;
+}
+
+.resource-card-content h3 {
+  margin: 0 0 11px;
+  color: var(--text);
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: -.45px;
+}
+
+.resource-card-content p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.85;
+}
+
+/* Resource tags */
+
+.resource-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.resource-tags span {
+  padding: 6px 10px;
+  border-radius: 20px;
+  border: 1px solid var(--line-subtle);
+  background: var(--surface-low);
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 600;
+}
+
+/* Card footer */
+
+.resource-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: auto;
+  padding-top: 21px;
+  border-top: 1px solid var(--line-subtle);
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.resource-card-footer svg {
+  transition: transform .2s ease;
+}
+
+.resource-card:hover .resource-card-footer svg {
+  transform: translate(4px, -4px);
+}
+
+/* Bottom strip */
+
+.resources-bottom-strip {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 27px;
+  padding: 21px 24px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--surface);
+  box-shadow: var(--shadow-small);
+}
+
+.resources-strip-icon {
+  width: 43px;
+  height: 43px;
+  flex: 0 0 43px;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  background: var(--surface-strong);
+  color: var(--muted);
+}
+
+.resources-strip-content {
+  flex: 1;
+}
+
+.resources-strip-content strong {
+  display: block;
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.resources-strip-content p {
+  margin: 5px 0 0;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.resources-strip-arrow {
+  flex: 0 0 auto;
+  color: var(--soft-muted);
+}
+
+/* Responsive */
+
+@media (max-width: 1150px) {
+
+  .resources-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .resources-heading-content {
+    grid-template-columns: 1fr;
+    gap: 17px;
+  }
+
+}
+
+@media (max-width: 720px) {
+
+  .resources-section {
+    padding: 85px 2px 45px;
+  }
+
+  .resources-heading {
+    margin-bottom: 27px;
+  }
+
+  .resources-heading-content h2 {
+    font-size: 32px;
+    letter-spacing: -1.2px;
+  }
+
+  .resources-heading-content > p {
+    font-size: 13px;
+  }
+
+  .resources-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .resource-card {
+    min-height: 285px;
+    padding: 23px;
+  }
+
+  .resources-bottom-strip {
+    padding: 17px;
+    gap: 11px;
+  }
+
+  .resources-strip-content strong {
+    font-size: 11px;
+  }
+
+  .resources-strip-content p {
+    font-size: 10px;
+  }
+
+}

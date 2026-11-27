@@ -16,6 +16,9 @@ import AIMatchingDeduplication from '../features/landing/components/AIMatchingDe
 import BestSupplierOfferSelection from '../features/landing/components/BestSupplierOfferSelection';
 import HowItWorks from '../features/landing/components/HowItWorks';
 
+import ResourcesSection from
+  '../features/landing/components/ResourcesSection';
+
 type Theme = 'light' | 'dark';
 
 const features = [
@@ -178,6 +181,7 @@ export default function App() {
           <AIMatchingDeduplication />
           <BestSupplierOfferSelection />
           <HowItWorks />
+          <ResourcesSection />
           <footer className="page-footer"><span>© 2026 Copia AI</span><span>Trusted intelligence for travel inventory</span></footer>
         </div>
       </main>
