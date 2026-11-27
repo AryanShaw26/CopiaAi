@@ -13,6 +13,8 @@ import SightseeingIntelligence from
   "../features/landing/components/SightseeingIntelligence";
 import AIMatchingDeduplication from '../features/landing/components/AIMatchingDeduplication';
 
+import BestSupplierOfferSelection from '../features/landing/components/BestSupplierOfferSelection';
+
 type Theme = 'light' | 'dark';
 
 const features = [
@@ -173,6 +175,7 @@ export default function App() {
           <HotelInventoryIntelligence />
           <SightseeingIntelligence />
           <AIMatchingDeduplication />
+          <BestSupplierOfferSelection />
           <footer className="page-footer"><span>© 2026 Copia AI</span><span>Trusted intelligence for travel inventory</span></footer>
         </div>
       </main>
