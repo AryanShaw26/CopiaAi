@@ -19,6 +19,9 @@ import HowItWorks from '../features/landing/components/HowItWorks';
 import ResourcesSection from
   '../features/landing/components/ResourcesSection';
 
+import CompanySection from
+  "../features/landing/components/CompanySection";
+
 type Theme = 'light' | 'dark';
 
 const features = [
@@ -182,6 +185,7 @@ export default function App() {
           <BestSupplierOfferSelection />
           <HowItWorks />
           <ResourcesSection />
+          <CompanySection />
           <footer className="page-footer"><span>© 2026 Copia AI</span><span>Trusted intelligence for travel inventory</span></footer>
         </div>
       </main>
