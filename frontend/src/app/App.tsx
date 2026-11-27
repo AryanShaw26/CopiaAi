@@ -14,6 +14,7 @@ import SightseeingIntelligence from
 import AIMatchingDeduplication from '../features/landing/components/AIMatchingDeduplication';
 
 import BestSupplierOfferSelection from '../features/landing/components/BestSupplierOfferSelection';
+import HowItWorks from '../features/landing/components/HowItWorks';
 
 type Theme = 'light' | 'dark';
 
@@ -176,6 +177,7 @@ export default function App() {
           <SightseeingIntelligence />
           <AIMatchingDeduplication />
           <BestSupplierOfferSelection />
+          <HowItWorks />
           <footer className="page-footer"><span>© 2026 Copia AI</span><span>Trusted intelligence for travel inventory</span></footer>
         </div>
       </main>
