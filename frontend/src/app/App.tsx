@@ -7,6 +7,7 @@ import {
 } from 'lucide-react';
 import '../styles/globals.css';
 import PlatformOverview from '../features/landing/components/PlatformOverview';
+import CoreCapabilities from '../features/landing/components/CoreCapabilities';
 
 type Theme = 'light' | 'dark';
 
@@ -164,6 +165,7 @@ export default function App() {
           <Hero />
           <InventoryStats />
           <PlatformOverview></PlatformOverview>
+          <CoreCapabilities />
           <footer className="page-footer"><span>© 2026 Copia AI</span><span>Trusted intelligence for travel inventory</span></footer>
         </div>
       </main>
