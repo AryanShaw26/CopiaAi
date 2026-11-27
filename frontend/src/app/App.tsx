@@ -6,6 +6,7 @@ import {
   ChartNoAxesColumnIncreasing, Binoculars, BedDouble,
 } from 'lucide-react';
 import '../styles/globals.css';
+import PlatformOverview from '../features/landing/components/PlatformOverview';
 
 type Theme = 'light' | 'dark';
 
@@ -162,6 +163,7 @@ export default function App() {
         <div className="page-content">
           <Hero />
           <InventoryStats />
+          <PlatformOverview></PlatformOverview>
           <footer className="page-footer"><span>© 2026 Copia AI</span><span>Trusted intelligence for travel inventory</span></footer>
         </div>
       </main>
