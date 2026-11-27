@@ -4179,3 +4179,254 @@ h1 { margin: 30px 0 18px; max-width: 690px; color: var(--text); font-size: clamp
     justify-content: center;
   }
 }
+
+/* =========================================
+   SECTION 11 - COPIA AI FOOTER
+========================================= */
+
+.copia-footer {
+  padding: 35px 42px 25px;
+  border-top: 1px solid rgba(130, 145, 178, 0.2);
+  background: rgba(130, 145, 178, 0.035);
+}
+
+/* Top CTA */
+
+.footer-top-cta {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding: 30px;
+  border: 1px solid rgba(130, 145, 178, 0.22);
+  border-radius: 24px;
+  background: rgba(130, 145, 178, 0.08);
+  margin-bottom: 65px;
+}
+
+.footer-cta-icon,
+.footer-logo-icon {
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 17px;
+  background: rgba(130, 145, 178, 0.16);
+  flex-shrink: 0;
+}
+
+.footer-cta-content {
+  flex: 1;
+}
+
+.footer-cta-content > span {
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: 1.2px;
+  color: var(--text-secondary, #8291b2);
+}
+
+.footer-cta-content h3 {
+  font-size: 21px;
+  margin: 8px 0;
+}
+
+.footer-cta-content p {
+  font-size: 13px;
+  color: var(--text-secondary, #8291b2);
+  line-height: 1.7;
+}
+
+.footer-cta-button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 20px;
+  border-radius: 13px;
+  background: var(--text-primary, #e5e7eb);
+  color: var(--surface-primary, #171a22);
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: 0.25s ease;
+}
+
+.footer-cta-button:hover {
+  transform: translateY(-3px);
+}
+
+/* Main Footer */
+
+.footer-main {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 80px;
+  padding-bottom: 55px;
+}
+
+.footer-brand {
+  max-width: 310px;
+}
+
+.footer-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: inherit;
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.footer-logo-icon {
+  width: 43px;
+  height: 43px;
+}
+
+.footer-brand > p {
+  margin: 22px 0;
+  font-size: 14px;
+  line-height: 1.9;
+  color: var(--text-secondary, #8291b2);
+}
+
+.footer-contact-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 13px;
+  font-weight: 650;
+  color: inherit;
+  text-decoration: none;
+}
+
+.footer-contact-link:hover {
+  opacity: 0.7;
+}
+
+/* Navigation */
+
+.footer-navigation {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.footer-link-group {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+.footer-link-group h4 {
+  font-size: 14px;
+  font-weight: 750;
+  margin-bottom: 7px;
+}
+
+.footer-link-group a {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  width: fit-content;
+  font-size: 12px;
+  text-decoration: none;
+  color: var(--text-secondary, #8291b2);
+  transition: 0.2s ease;
+}
+
+.footer-link-group a svg {
+  opacity: 0;
+  transition: 0.2s ease;
+}
+
+.footer-link-group a:hover {
+  color: var(--text-primary, #ffffff);
+}
+
+.footer-link-group a:hover svg {
+  opacity: 1;
+}
+
+/* Bottom Footer */
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(130, 145, 178, 0.2);
+  font-size: 12px;
+  color: var(--text-secondary, #8291b2);
+}
+
+.footer-trust {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.footer-bottom-links {
+  display: flex;
+  gap: 22px;
+}
+
+.footer-bottom-links a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.footer-bottom-links a:hover {
+  color: var(--text-primary, #ffffff);
+}
+
+/* Responsive */
+
+@media (max-width: 1100px) {
+  .footer-main {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .footer-brand {
+    max-width: 450px;
+  }
+}
+
+@media (max-width: 768px) {
+  .copia-footer {
+    padding: 25px 20px;
+  }
+
+  .footer-top-cta {
+    flex-wrap: wrap;
+    padding: 23px;
+  }
+
+  .footer-cta-content {
+    flex-basis: 100%;
+  }
+
+  .footer-navigation {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 35px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 420px) {
+  .footer-navigation {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px 15px;
+  }
+
+  .footer-cta-button {
+    width: 100%;
+    justify-content: center;
+  }
+}

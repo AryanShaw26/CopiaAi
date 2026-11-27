@@ -22,6 +22,8 @@ import ResourcesSection from
 import CompanySection from
   "../features/landing/components/CompanySection";
 
+import Footer from "../features/landing/components/Footer";
+
 type Theme = 'light' | 'dark';
 
 const features = [
@@ -186,6 +188,7 @@ export default function App() {
           <HowItWorks />
           <ResourcesSection />
           <CompanySection />
+          <Footer />
           <footer className="page-footer"><span>© 2026 Copia AI</span><span>Trusted intelligence for travel inventory</span></footer>
         </div>
       </main>
