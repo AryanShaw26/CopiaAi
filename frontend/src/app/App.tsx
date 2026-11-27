@@ -11,6 +11,7 @@ import CoreCapabilities from '../features/landing/components/CoreCapabilities';
 import HotelInventoryIntelligence from '../features/landing/components/HotelInventoryIntelligence';
 import SightseeingIntelligence from
   "../features/landing/components/SightseeingIntelligence";
+import AIMatchingDeduplication from '../features/landing/components/AIMatchingDeduplication';
 
 type Theme = 'light' | 'dark';
 
@@ -171,6 +172,7 @@ export default function App() {
           <CoreCapabilities />
           <HotelInventoryIntelligence />
           <SightseeingIntelligence />
+          <AIMatchingDeduplication />
           <footer className="page-footer"><span>© 2026 Copia AI</span><span>Trusted intelligence for travel inventory</span></footer>
         </div>
       </main>
